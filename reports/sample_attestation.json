@@ -1,0 +1,39 @@
+{
+  "schema_version": "1.0.0",
+  "attestation_id": "att-effc1b468b8b4b01",
+  "issued_at_utc": "2026-12-25T19:26:18Z",
+  "issuer_key_id": "release-ci-ed25519-01",
+  "lineage": {
+    "model_id": "org/llm-edge-7b",
+    "model_version": "1.4.0-rc1",
+    "base_model_digest": "bd57656d5ace619b37451f8faaf0161c3b4f34e33ac95ea22b043912fcab77fa",
+    "dataset_lineage_hash": "80eeb58b408d68ebac8eb4bd76ac6bfd4fcd820da0ddf38a3131f17c710518e6",
+    "tokenizer_digest": "5aa111b34a3c6f8d169c9be76b054433c7d5c408eeb86926f1536b67b3e15882",
+    "lora_adapter_digests": {
+      "domain_adapter": "0e78d2fc2690cea32153487f90175ccec644992485b638d400663cf6575edfa2"
+    },
+    "quantization_spec": {
+      "scheme": "INT8",
+      "bits": 8,
+      "group_size": 128,
+      "symmetric": true,
+      "calibration_dataset_hash": "1fc151f3fdd306d5885ca824e9342db77e102230f02e9539ecc21abb569bfc32"
+    },
+    "extra_artifacts": {
+      "quantized_int8": "b6851456116ce9889c26ac5ad5b25b9206730ba2215ef62635db37090107a6d4"
+    }
+  },
+  "component_digests": {
+    "artifact:quantized_int8": "b6851456116ce9889c26ac5ad5b25b9206730ba2215ef62635db37090107a6d4",
+    "base_model": "bd57656d5ace619b37451f8faaf0161c3b4f34e33ac95ea22b043912fcab77fa",
+    "dataset_lineage": "80eeb58b408d68ebac8eb4bd76ac6bfd4fcd820da0ddf38a3131f17c710518e6",
+    "lora:domain_adapter": "0e78d2fc2690cea32153487f90175ccec644992485b638d400663cf6575edfa2",
+    "quantization_calibration_dataset": "1fc151f3fdd306d5885ca824e9342db77e102230f02e9539ecc21abb569bfc32",
+    "tokenizer": "5aa111b34a3c6f8d169c9be76b054433c7d5c408eeb86926f1536b67b3e15882"
+  },
+  "merkle_root": "5d63d820c974ea15afa0f4b8922edd5f210c857bcdb90d6666daff98d8d4c20a",
+  "gate_verdict": "GO",
+  "policy_name": "production-strict-v1",
+  "signature_b64": "P9a1PQ7ikMeC2vzwq9JkKsOBz+WS6VOSA+bWw3ia+3vcAbH66YftW1B5k34RukkAlhFK29LOEftt4wN361fKAA==",
+  "public_key_pem": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEA7fLjW/fQ52OUq+8YFi29vWcwfVnVkVdSwbvrQxxul1s=\n-----END PUBLIC KEY-----\n"
+}
